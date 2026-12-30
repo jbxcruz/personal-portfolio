@@ -96,7 +96,7 @@ export default function SpaceGuardian({ onGameOver }) {
 
     const acc = profile.acc || {};
     const shieldStock = acc.holoshield?.lvl || 0;   // consumable Holo-Shields
-    const maxHearts = MAX_HEARTS + (acc.health?.lvl || 0);
+    const maxHearts = 100;
     const fireMult = 1 - 0.08 * (acc.firerate?.lvl || 0);
     const orbLvl = acc.orb ? acc.orb.lvl : -1;
     const twinOrbLvl = acc.twinorb ? acc.twinorb.lvl : -1;
